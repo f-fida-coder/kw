@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hide scrollbars globally */
+* {
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    font-family: 'FONTSPRING DEMO - Averta Std';
+    /* Internet Explorer 10+ */
+}
+
+*::-webkit-scrollbar {
+    display: none;
+    /* WebKit */
+}
+
+/* Slick Carousel Custom Styles */
+.slick-dots {
+    bottom: -50px;
+}
+
+.slick-dots li button:before {
+    color: #3B82F6; /* Bright Blue */
+    font-size: 12px;
+}
+
+.slick-dots li.slick-active button:before {
+    color: #3B82F6; /* Bright Blue */
+}
+
+.slick-prev,
+.slick-next {
+    z-index: 1;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    color: #3B82F6; /* Bright Blue */
+    font-size: 20px;
+}
+
+/* Custom scrollbar hiding utility */
+.scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Smooth transitions */
+* {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Custom gradient backgrounds */
+.gradient-casino {
+    background: linear-gradient(135deg, #1E3A8A 0%, #0A192F 100%); /* Royal Blue to Deep Navy */
+}
+
+.gradient-sports {
+    background: linear-gradient(135deg, #3B82F6 0%, #1E3A8A 100%); /* Bright Blue to Royal Blue */
+}
+
+.gradient-lottery {
+    background: linear-gradient(135deg, #FFD700 0%, #3B82F6 100%); /* Gold to Bright Blue */
+}
+
+.gradient-racing {
+    background: linear-gradient(135deg, #FFD700 0%, #1E3A8A 100%); /* Gold to Royal Blue */
+}
+
+/* Ensure no scrollbars appear anywhere */
+body {
+    overflow-x: hidden;
+    background-color: #0A192F; /* Deep Navy – Background */
+    color: #E5E7EB; /* Light Gray – Text balance */
+}
+
+/* Custom scrollbar hiding for specific elements */
+.no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.gradient_active {
+    background: linear-gradient(90deg, rgba(35, 238, 136, 0.2), rgba(35, 238, 136, 0));
+    background-color: #323738;
+}
+
+.gradient:hover {
+    background: linear-gradient(90deg, rgba(35, 238, 136, 0.2), rgba(35, 238, 136, 0));
+    background-color: #323738;
+}
+
+.sidebar_main {
+    background-image: radial-gradient(85.75% 170.25% at 0% 100%, rgba(252, 60, 60, 0.15) 0%, rgba(252, 60, 60, 0) 100%);
+    background-color: #323738;
+}
+
+.lotterySectionItemStyleWrap {
+    color: white;
+    background: linear-gradient(rgba(244, 62, 139, 0) 0%, rgba(244, 62, 139, 0.6) 100%), rgb(50, 55, 56);
+}
+
+.button-brand {
+    color: rgb(var(--primary_brand));
+    font-weight: 800;
+    background-image: linear-gradient(90deg, #24ee89, #9fe871);
+    box-shadow: 0 0 12px #23ee884d, 0 -2px #1dca6a inset;
+}
+
+.dark_list {
+    /* background-color: rgba(23 26 26, 0.7); */
+    background: rgba(23, 26, 26, 0.7);
+}
